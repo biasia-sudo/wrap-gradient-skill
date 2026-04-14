@@ -17,13 +17,13 @@ It is designed to work as a generic skill for agents such as Codex, Claude Code,
 ### Install from GitHub repo
 
 ```bash
-npx skills add BIAsia/wrap-gradient-skill -y -g
+npx skills add biasia-sudo/wrap-gradient-skill -y -g
 ```
 
 ### Install from raw SKILL.md
 
 ```bash
-npx skills add https://raw.githubusercontent.com/BIAsia/wrap-gradient-skill/main/SKILL.md -y -g
+npx skills add https://raw.githubusercontent.com/biasia-sudo/wrap-gradient-skill/main/SKILL.md -y -g
 ```
 
 ## Usage
